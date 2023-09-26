@@ -1,4 +1,4 @@
-ADb68)# Heading:
+# Heading:
 [SI no][Name][division]
 [_____][_____][_____]
 [1][appu][B]
