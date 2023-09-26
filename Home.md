@@ -3,6 +3,4 @@
 [_____][_____][_____]
 [1][appu][B]
 ## Heading 2
-Project management 
-### Heading 3
-Loading![Kle](https://images.app.goo.gl/oi1KcP3b7cwzADb68)
+[Kle](https://images.app.goo.gl/oi1KcP3b7cwzADb68)
